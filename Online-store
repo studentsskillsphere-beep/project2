@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopNow - Online Store</title>
+</head>
+<body>
+
+
+<!-- ============================
+     TOP BAR
+============================= -->
+<marquee bgcolor="#ed1c24">
+  <font color="white" size="2">
+    &nbsp;&nbsp;&nbsp;
+    FREE SHIPPING on orders above p;499  &nbsp;|&nbsp;
+    USE CODE: <b>SAVE20</b> for 20% OFF &nbsp;|&nbsp;
+    SALE: Up to 70% off on Electronics &nbsp;|&nbsp;
+    New Arrivals Every Monday &nbsp;|&nbsp;
+    Cash on Delivery Available &nbsp;|&nbsp;
+    FREE RETURNS within 30 days
+    &nbsp;&nbsp;&nbsp;
+  </font>
+</marquee>
+
+<hr>
+
+<!-- ============================
+     HEADER / NAVIGATION
+============================= -->
+<table width="100%" border="0" cellpadding="10" cellspacing="0" bgcolor="#1a1a2e">
+  <tr>
+    <td width="20%">
+      <font color="#ff6b35" size="6"><b>&#128722; ShopNow</b></font><br>
+      <font color="aaaaa#a" size="1">Your One-Stop Online Store</font>
+    </td>
+    <td width="50%" align="center">
+      <form action="#" method="get">
+        <input type="text" name="q" size="45" value="" placeholder="Search for products, brands, categories...">
+        &nbsp;
+        <input type="submit" value="&#128269; Search">
+      </form>
+    </td>
+    <td width="30%" align="right">
+      <font color="white" size="2">
+        <a href="#"><font color="#ffcc00">&#128100; Sign In</font></a>
+        &nbsp;|&nbsp;
+        <a href="#"><font color="#ffcc00">&#128100; Register</font></a>
+        &nbsp;&nbsp;
+        <a href="#"><font color="#ffcc00">&#10084; Wishlist (0)</font></a>
+        &nbsp;&nbsp;
+        <a href="#"><font color="#ff6b35">&#128722; Cart (3)</font></a>
+      </font>
+    </td>
+  </tr>
+</table>
+
+<!-- NAV BAR -->
+<table width="100%" border="0" cellpadding="8" cellspacing="0" bgcolor="#e16213">
+  <tr align="center">
+    <td><a href="#"><font color="white" size="2"><b>&#127968; Home</b></font></a></td>
+    <td><a href="#"><font color="white" size="2">&#128247; Electronics</font></a></td>
+    <td><a href="#"><font color="white" size="2">&#128248; Mobiles</font></a></td>
+    <td><a href="#"><font color="white" size="2">&#128187; Computers</font></a></td>
+    <td><a href="#"><font color="white" size="2">&#128084; Fashion</font></a></td>
+    <td><a href="#"><font color="white" size="2">&#128149; Beauty</font></a></td>
+    <td><a href="#"><font color="white" size="2">&#127968; Home &amp; Kitchen</font></a></td>
+    <td><a href="#"><font color="white" size="2">&#128218; Books</font></a></td>
+    <td><a href="#"><font color="white" size="2">&#127944; Sports</font></a></td>
+    <td><a href="#"><font color="white" size="2">&#127829; Grocery</font></a></td>
+    <td bgcolor="#cc0000"><a href="#"><font color="white" size="2"><b>&#128293; SALE</b></font></a></td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ============================
+     HERO BANNER
+============================= -->
+<table width="100%" border="2" bordercolor="#ff6b35" cellpadding="30" cellspacing="0" bgcolor="#0f3460">
+  <tr>
+    <td width="60%">
+      <font color="#ff6b35" size="2"><b>&#127381; LIMITED TIME OFFER</b></font><br><br>
+      <font color="white" size="7"><b>Big Billion</b></font><br>
+      <font color="#ffcc00" size="7"><b>Days Sale!</b></font><br><br>
+      <font color="#cccccc" size="3">Up to <font color="#ff6b35" size="5"><b>80% OFF</b></font> on top brands</font><br><br>
+      <font color="#aaaaaa" size="2">Grab the best deals before they're gone. Limited stock available!</font><br><br>
+      <input type="button" value="  Shop Now &gt;&gt;  ">
+      &nbsp;&nbsp;
+      <input type="button" value="  View All Deals  ">
+    </td>
+    <td width="40%" align="center">
+      <img src="https://placehold.co/350x220/ff6b35/ffffff?text=BIG+SALE+80%25+OFF" width="350" height="220" alt="Sale Banner">
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<!-- ============================
+     QUICK CATEGORY ICONS
+============================= -->
+<center>
+  <font size="4"><b>Shop by Category</b></font>
+</center>
+<br>
+<table width="100%" border="1" bordercolor="#dddddd" cellpadding="15" cellspacing="5">
+  <tr align="center">
+    <td width="12%">
+      <a href="#">
+        <img src="https://placehold.co/80x80/e8f4f8/333333?text=&#128247;" width="70" height="70" alt="Mobiles"><br>
+        <font size="2"><b>Mobiles</b></font>
+      </a>
+    </td>
+    <td width="12%">
+      <a href="#">
+        <img src="https://placehold.co/80x80/fff3e0/333333?text=TV" width="70" height="70" alt="TV"><br>
+        <font size="2"><b>Television</b></font>
+      </a>
+    </td>
+    <td width="12%">
+      <a href="#">
+        <img src="https://placehold.co/80x80/f3e5f5/333333?text=AC" width="70" height="70" alt="Appliances"><br>
+        <font size="2"><b>Appliances</b></font>
+      </a>
+    </td>
+    <td width="12%">
+      <a href="#">
+        <img src="https://placehold.co/80x80/e8f5e9/333333?text=&#128084;" width="70" height="70" alt="Fashion"><br>
+        <font size="2"><b>Fashion</b></font>
+      </a>
+    </td>
+    <td width="12%">
+      <a href="#">
+        <img src="https://placehold.co/80x80/fce4ec/333333?text=&#128149;" width="70" height="70" alt="Beauty"><br>
+        <font size="2"><b>Beauty</b></font>
+      </a>
+    </td>
+    <td width="12%">
+      <a href="#">
+        <img src="https://placehold.co/80x80/e3f2fd/333333?text=&#128218;" width="70" height="70" alt="Books"><br>
+        <font size="2"><b>Books</b></font>
+      </a>
+    </td>
+    <td width="12%">
+      <a href="#">
+        <img src="https://placehold.co/80x80/fff8e1/333333?text=&#127944;" width="70" height="70" alt="Sports"><br>
+        <font size="2"><b>Sports</b></font>
+      </a>
+    </td>
+    <td width="12%">
+      <a href="#">
+        <img src="https://placehold.co/80x80/f1f8e9/333333?text=&#127829;" width="70" height="70" alt="Grocery"><br>
+        <font size="2"><b>Grocery</b></font>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ============================
+     MAIN BODY - SIDEBAR + PRODUCTS
+============================= -->
+<table width="100%" border="0" cellpadding="10" cellspacing="5">
+  <tr valign="top">
+
+    <!-- SIDEBAR -->
+    <td width="18%" bgcolor="#f8f8f8">
+      <table width="100%" border="1" bordercolor="#cccccc" cellpadding="8" cellspacing="0">
+        <tr bgcolor="#1a1a2e">
+          <td><font color="white"><b>&#127857; Filter Products</b></font></td>
+        </tr>
+
+        <!-- Category Filter -->
+        <tr bgcolor="#f0f0f0">
+          <td><b>Category</b></td>
+        </tr>
+        <tr>
+          <td>
+            <input type="checkbox" name="cat" value="electronics"> Electronics<br>
+            <input type="checkbox" name="cat" value="mobiles" checked> Mobiles<br>
+            <input type="checkbox" name="cat" value="fashion"> Fashion<br>
+            <input type="checkbox" name="cat" value="books"> Books<br>
+            <input type="checkbox" name="cat" value="sports"> Sports<br>
+            <input type="checkbox" name="cat" value="beauty"> Beauty
+          </td>
+        </tr>
+
+        <!-- Brand Filter -->
+        <tr bgcolor="#f0f0f0">
+          <td><b>Brand</b></td>
+        </tr>
+        <tr>
+          <td>
+            <input type="checkbox" name="brand" value="samsung" checked> Samsung<br>
+            <input type="checkbox" name="brand" value="apple"> Apple<br>
+            <input type="checkbox" name="brand" value="sony"> Sony<br>
+            <input type="checkbox" name="brand" value="oneplus"> OnePlus<br>
+            <input type="checkbox" name="brand" value="xiaomi"> Xiaomi<br>
+            <input type="checkbox" name="brand" value="lg"> LG<br>
+            <input type="checkbox" name="brand" value="nike"> Nike<br>
+            <input type="checkbox" name="brand" value="adidas"> Adidas
+          </td>
+        </tr>
+
+        <!-- Price Filter -->
+        <tr bgcolor="#f0f0f0">
+          <td><b>Price Range</b></td>
+        </tr>
+        <tr>
+          <td>
+            <input type="radio" name="price" value="0-500"> Under &#8377;500<br>
+            <input type="radio" name="price" value="500-1000"> &#8377;500 - &#8377;1,000<br>
+            <input type="radio" name="price" value="1000-5000"> &#8377;1,000 - &#8377;5,000<br>
+            <input type="radio" name="price" value="5000-10000" checked> &#8377;5,000 - &#8377;10,000<br>
+            <input type="radio" name="price" value="10000+"> Above &#8377;10,000
+          </td>
+        </tr>
+
+        <!-- Rating Filter -->
+        <tr bgcolor="#f0f0f0">
+          <td><b>Customer Rating</b></td>
+        </tr>
+        <tr>
+          <td>
+            <input type="checkbox" name="rating" value="4"> &#11088;&#11088;&#11088;&#11088; &amp; above<br>
+            <input type="checkbox" name="rating" value="3"> &#11088;&#11088;&#11088; &amp; above<br>
+            <input type="checkbox" name="rating" value="2"> &#11088;&#11088; &amp; above
+          </td>
+        </tr>
+
+        <!-- Discount Filter -->
+        <tr bgcolor="#f0f0f0">
+          <td><b>Discount</b></td>
+        </tr>
+        <tr>
+          <td>
+            <input type="checkbox" name="disc" value="10"> 10% or more<br>
+            <input type="checkbox" name="disc" value="20"> 20% or more<br>
+            <input type="checkbox" name="disc" value="30"> 30% or more<br>
+            <input type="checkbox" name="disc" value="50"> 50% or more
+          </td>
+        </tr>
+
+        <!-- Availability -->
+        <tr bgcolor="#f0f0f0">
+          <td><b>Availability</b></td>
+        </tr>
+        <tr>
+          <td>
+            <input type="checkbox" name="avail" value="instock" checked> In Stock<br>
+            <input type="checkbox" name="avail" value="cod"> Cash on Delivery
+          </td>
+        </tr>
+
+        <tr>
+          <td align="center">
+            <br>
+            <input type="submit" value="Apply Filters">
+            &nbsp;
+            <input type="reset" value="Clear All">
+          </td>
+        </tr>
+      </table>
+    </td>
+
+    <!-- MAIN PRODUCT AREA -->
+    <td width="82%">
+
+      <!-- Sort Bar -->
+      <table width="100%" border="1" bordercolor="#dddddd" cellpadding="8" cellspacing="0" bgcolor="#f5f5f5">
+        <tr>
+          <td>
+            <font size="2">Showing <b>1–12</b> of <b>248 results</b> for <b>"Mobiles"</b></font>
+            &nbsp;&nbsp;&nbsp;
+            <b>Sort by:</b>
+            <select name="sort">
+              <option value="popular">Popularity</option>
+              <option value="newest">Newest First</option>
+              <option value="price_low">Price: Low to High</option>
+              <option value="price_high">Price: High to Low</option>
+              <option value="rating">Customer Rating</option>
+              <option value="discount">Discount</option>
+            </select>
+            &nbsp;&nbsp;
+            <b>Show:</b>
+            <select name="perpage">
+              <option value="12" selected>12 per page</option>
+              <option value="24">24 per page</option>
+              <option value="48">48 per page</option>
+            </select>
+          </td>
+        </tr>
+      </table>
+
+      <br>
+
+      <!-- ====== FEATURED BANNER ROW ====== -->
+      <table width="100%" border="0" cellpadding="5" cellspacing="5">
+        <tr>
+          <td width="50%">
+            <table width="100%" border="2" bordercolor="#ff6b35" cellpadding="15" bgcolor="#fff3e0">
+              <tr>
+                <td>
+                  <font color="#cc0000" size="2"><b>&#128293; Flash Sale — Ends in 02:45:30</b></font><br>
+                  <font size="4"><b>Smartphones Under &#8377;15,000</b></font><br>
+                  <font color="#666666" size="2">Top brands, latest models</font><br><br>
+                  <input type="button" value=" Grab Deal ">
+                </td>
+                <td align="center">
+                  <img src="https://placehold.co/130x100/ff6b35/ffffff?text=FLASH+SALE" width="130" height="100" alt="Flash Sale">
+                </td>
+              </tr>
+            </table>
+          </td>
+          <td width="50%">
+            <table width="100%" border="2" bordercolor="#4caf50" cellpadding="15" bgcolor="#e8f5e9">
+              <tr>
+                <td>
+                  <font color="#2e7d32" size="2"><b>&#127381; New Arrival</b></font><br>
+                  <font size="4"><b>Samsung Galaxy S25</b></font><br>
+                  <font color="#666666" size="2">Just launched — exclusive price</font><br><br>
+                  <input type="button" value=" Buy Now ">
+                </td>
+                <td align="center">
+                  <img src="https://placehold.co/130x100/4caf50/ffffff?text=NEW+ARRIVAL" width="130" height="100" alt="New Arrival">
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+      </table>
+
+      <br>
+      <hr>
+      <center><font size="4"><b>&#128722; Featured Products</b></font></center>
+      <hr>
+      <br>
+
+      <!-- ====== PRODUCT GRID ROW 1 ====== -->
+      <table width="100%" border="0" cellpadding="8" cellspacing="8">
+        <tr valign="top">
+
+          <!-- PRODUCT 1 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#fff8e1">
+                <td align="center"><font color="#cc0000" size="1"><b>&#11088; BESTSELLER</b></font></td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="#">
+                    <img src="https://placehold.co/180x180/e8eaf6/3f51b5?text=iPhone+15" width="180" height="180" alt="iPhone 15">
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <font size="1" color="#888888">Apple</font><br>
+                  <a href="#"><b>Apple iPhone 15 (128GB) - Black</b></a><br>
+                  <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#11088;</font> <font size="1">(4.8) 12,456 reviews</font><br>
+                  <br>
+                  <font size="3"><b>&#8377;79,900</b></font>
+                  &nbsp;<font size="1" color="#888888"><s>&#8377;89,900</s></font>
+                  &nbsp;<font color="#cc0000" size="1"><b>11% off</b></font><br>
+                  <font color="#388e3c" size="1">&#10003; Free Delivery by Tomorrow</font><br>
+                  <font color="#388e3c" size="1">&#10003; Cash on Delivery</font><br>
+                  <br>
+                  <input type="button" value="Add to Cart &#128722;">
+                  &nbsp;
+                  <a href="#">&#10084;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 2 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#ffebee">
+                <td align="center"><font color="#cc0000" size="1"><b>&#128293; 40% OFF</b></font></td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="#">
+                    <img src="https://placehold.co/180x180/e0f7fa/006064?text=Samsung+S25" width="180" height="180" alt="Samsung S25">
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <font size="1" color="#888888">Samsung</font><br>
+                  <a href="#"><b>Samsung Galaxy S25 Ultra 5G (256GB)</b></a><br>
+                  <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#11088;</font> <font size="1">(4.7) 8,902 reviews</font><br>
+                  <br>
+                  <font size="3"><b>&#8377;1,09,999</b></font>
+                  &nbsp;<font size="1" color="#888888"><s>&#8377;1,34,999</s></font>
+                  &nbsp;<font color="#cc0000" size="1"><b>19% off</b></font><br>
+                  <font color="#388e3c" size="1">&#10003; Free Delivery by Tomorrow</font><br>
+                  <font color="#ff6600" size="1">&#9203; Only 5 left in stock!</font><br>
+                  <br>
+                  <input type="button" value="Add to Cart &#128722;">
+                  &nbsp;
+                  <a href="#">&#10084;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 3 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#e8f5e9">
+                <td align="center"><font color="#2e7d32" size="1"><b>&#127381; NEW LAUNCH</b></font></td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="#">
+                    <img src="https://placehold.co/180x180/f3e5f5/6a1b9a?text=OnePlus+13" width="180" height="180" alt="OnePlus 13">
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <font size="1" color="#888888">OnePlus</font><br>
+                  <a href="#"><b>OnePlus 13 5G (512GB) - Midnight Ocean</b></a><br>
+                  <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#9733;</font> <font size="1">(4.5) 5,231 reviews</font><br>
+                  <br>
+                  <font size="3"><b>&#8377;69,999</b></font>
+                  &nbsp;<font size="1" color="#888888"><s>&#8377;74,999</s></font>
+                  &nbsp;<font color="#cc0000" size="1"><b>7% off</b></font><br>
+                  <font color="#388e3c" size="1">&#10003; Free Delivery by Thursday</font><br>
+                  <font color="#388e3c" size="1">&#10003; No-cost EMI Available</font><br>
+                  <br>
+                  <input type="button" value="Add to Cart &#128722;">
+                  &nbsp;
+                  <a href="#">&#10084;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 4 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#f3e5f5">
+                <td align="center"><font color="#6a1b9a" size="1"><b>&#128142; SPONSORED</b></font></td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="#">
+                    <img src="https://placehold.co/180x180/fff8e1/f57f17?text=Xiaomi+15" width="180" height="180" alt="Xiaomi 15">
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <font size="1" color="#888888">Xiaomi</font><br>
+                  <a href="#"><b>Xiaomi 15 Pro 5G (256GB) - White</b></a><br>
+                  <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#9733;</font> <font size="1">(4.4) 3,100 reviews</font><br>
+                  <br>
+                  <font size="3"><b>&#8377;59,999</b></font>
+                  &nbsp;<font size="1" color="#888888"><s>&#8377;79,999</s></font>
+                  &nbsp;<font color="#cc0000" size="1"><b>25% off</b></font><br>
+                  <font color="#388e3c" size="1">&#10003; Free Delivery by Friday</font><br>
+                  <font color="#388e3c" size="1">&#10003; Cash on Delivery</font><br>
+                  <br>
+                  <input type="button" value="Add to Cart &#128722;">
+                  &nbsp;
+                  <a href="#">&#10084;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+        </tr>
+      </table>
+
+      <br>
+
+      <!-- ====== PRODUCT GRID ROW 2 ====== -->
+      <table width="100%" border="0" cellpadding="8" cellspacing="8">
+        <tr valign="top">
+
+          <!-- PRODUCT 5 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#f5f5f5">
+                <td align="center"><font color="#555555" size="1"><b>&#128293; HOT DEAL</b></font></td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="#">
+                    <img src="https://placehold.co/180x180/e8eaf6/283593?text=Sony+TV" width="180" height="180" alt="Sony TV">
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <font size="1" color="#888888">Sony</font><br>
+                  <a href="#"><b>Sony Bravia 55" 4K OLED Smart TV</b></a><br>
+                  <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#11088;</font> <font size="1">(4.9) 2,087 reviews</font><br>
+                  <br>
+                  <font size="3"><b>&#8377;1,29,990</b></font>
+                  &nbsp;<font size="1" color="#888888"><s>&#8377;1,79,990</s></font>
+                  &nbsp;<font color="#cc0000" size="1"><b>28% off</b></font><br>
+                  <font color="#388e3c" size="1">&#10003; Free Installation</font><br>
+                  <font color="#388e3c" size="1">&#10003; 3 Year Warranty</font><br>
+                  <br>
+                  <input type="button" value="Add to Cart &#128722;">
+                  &nbsp;
+                  <a href="#">&#10084;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 6 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#e8f5e9">
+                <td align="center"><font color="#2e7d32" size="1"><b>&#9989; TOP RATED</b></font></td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="#">
+                    <img src="https://placehold.co/180x180/fce4ec/880e4f?text=Nike+Shoes" width="180" height="180" alt="Nike Shoes">
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <font size="1" color="#888888">Nike</font><br>
+                  <a href="#"><b>Nike Air Max 270 Running Shoes (Size 9)</b></a><br>
+                  <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#9733;</font> <font size="1">(4.6) 9,443 reviews</font><br>
+                  <br>
+                  <font size="3"><b>&#8377;8,995</b></font>
+                  &nbsp;<font size="1" color="#888888"><s>&#8377;12,995</s></font>
+                  &nbsp;<font color="#cc0000" size="1"><b>31% off</b></font><br>
+                  <font color="#388e3c" size="1">&#10003; Free Delivery Tomorrow</font><br>
+                  <font color="#388e3c" size="1">&#10003; Easy 30-day Returns</font><br>
+                  <br>
+                  <input type="button" value="Add to Cart &#128722;">
+                  &nbsp;
+                  <a href="#">&#10084;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 7 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#fff3e0">
+                <td align="center"><font color="#e65100" size="1"><b>&#128250; TRENDING</b></font></td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="#">
+                    <img src="https://placehold.co/180x180/e0f7fa/004d40?text=Dell+Laptop" width="180" height="180" alt="Dell Laptop">
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <font size="1" color="#888888">Dell</font><br>
+                  <a href="#"><b>Dell XPS 15 Laptop (i7, 16GB RAM, 512GB)</b></a><br>
+                  <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#9733;</font> <font size="1">(4.5) 1,788 reviews</font><br>
+                  <br>
+                  <font size="3"><b>&#8377;1,24,990</b></font>
+                  &nbsp;<font size="1" color="#888888"><s>&#8377;1,49,990</s></font>
+                  &nbsp;<font color="#cc0000" size="1"><b>17% off</b></font><br>
+                  <font color="#388e3c" size="1">&#10003; Free Delivery by Friday</font><br>
+                  <font color="#388e3c" size="1">&#10003; EMI from &#8377;5,833/mo</font><br>
+                  <br>
+                  <input type="button" value="Add to Cart &#128722;">
+                  &nbsp;
+                  <a href="#">&#10084;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 8 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#fce4ec">
+                <td align="center"><font color="#ad1457" size="1"><b>&#10084; WOMEN'S PICK</b></font></td>
+              </tr>
+              <tr>
+                <td align="center">
+                  <a href="#">
+                    <img src="https://placehold.co/180x180/f8bbd0/880e4f?text=Saree" width="180" height="180" alt="Saree">
+                  </a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <font size="1" color="#888888">FabIndia</font><br>
+                  <a href="#"><b>FabIndia Pure Silk Kanjivaram Saree</b></a><br>
+                  <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#11088;</font> <font size="1">(4.8) 6,320 reviews</font><br>
+                  <br>
+                  <font size="3"><b>&#8377;4,499</b></font>
+                  &nbsp;<font size="1" color="#888888"><s>&#8377;8,999</s></font>
+                  &nbsp;<font color="#cc0000" size="1"><b>50% off</b></font><br>
+                  <font color="#388e3c" size="1">&#10003; Free Delivery by Tomorrow</font><br>
+                  <font color="#388e3c" size="1">&#10003; Gift Wrap Available</font><br>
+                  <br>
+                  <input type="button" value="Add to Cart &#128722;">
+                  &nbsp;
+                  <a href="#">&#10084;</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+
+        </tr>
+      </table>
+
+      <br>
+
+      <!-- ====== WIDE PROMO BANNER ====== -->
+      <table width="100%" border="2" bordercolor="#1565C0" cellpadding="20" bgcolor="#e3f2fd">
+        <tr>
+          <td width="70%">
+            <font color="#0d47a1" size="5"><b>&#128179; No-Cost EMI Available!</b></font><br>
+            <font size="3">Shop now, pay later. EMI starting from <b>&#8377;499/month</b> with 0% interest.</font><br>
+            <font size="2" color="#555555">Available on HDFC, ICICI, SBI, Axis Bank credit cards &amp; Bajaj Finserv.</font><br><br>
+            <input type="button" value=" Learn More About EMI ">
+          </td>
+          <td width="30%" align="center">
+            <img src="https://placehold.co/220x100/1565C0/ffffff?text=0%25+EMI+Available" width="220" height="100" alt="EMI Banner">
+          </td>
+        </tr>
+      </table>
+
+      <br>
+
+      <!-- ====== PRODUCT GRID ROW 3 ====== -->
+      <center><font size="4"><b>&#128142; Top Deals Today</b></font></center>
+      <br>
+      <table width="100%" border="0" cellpadding="8" cellspacing="8">
+        <tr valign="top">
+
+          <!-- PRODUCT 9 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#f5f5f5">
+                <td align="center"><font size="1" color="#888">&#128247; CAMERA</font></td>
+              </tr>
+              <tr><td align="center">
+                <a href="#"><img src="https://placehold.co/180x180/fafafa/333?text=Canon+DSLR" width="180" height="180" alt="Camera"></a>
+              </td></tr>
+              <tr><td>
+                <font size="1" color="#888">Canon</font><br>
+                <a href="#"><b>Canon EOS 1500D 24.1MP DSLR Camera</b></a><br>
+                <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#9733;</font> <font size="1">(4.4) 3,210 reviews</font><br><br>
+                <font size="3"><b>&#8377;34,995</b></font>
+                &nbsp;<font size="1" color="#888"><s>&#8377;42,995</s></font>
+                &nbsp;<font color="#cc0000" size="1"><b>19% off</b></font><br>
+                <font color="#388e3c" size="1">&#10003; Free Bag + 16GB Card</font><br>
+                <font color="#388e3c" size="1">&#10003; 2 Year Warranty</font><br><br>
+                <input type="button" value="Add to Cart &#128722;">&nbsp;<a href="#">&#10084;</a>
+              </td></tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 10 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#fff8e1">
+                <td align="center"><font size="1" color="#e65100">&#127829; GROCERY</font></td>
+              </tr>
+              <tr><td align="center">
+                <a href="#"><img src="https://placehold.co/180x180/dcedc8/33691e?text=Organic+Set" width="180" height="180" alt="Grocery"></a>
+              </td></tr>
+              <tr><td>
+                <font size="1" color="#888">Organic India</font><br>
+                <a href="#"><b>Organic India Premium Grocery Pack (5kg)</b></a><br>
+                <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#11088;</font> <font size="1">(4.9) 15,000 reviews</font><br><br>
+                <font size="3"><b>&#8377;1,299</b></font>
+                &nbsp;<font size="1" color="#888"><s>&#8377;1,799</s></font>
+                &nbsp;<font color="#cc0000" size="1"><b>28% off</b></font><br>
+                <font color="#388e3c" size="1">&#10003; Delivered in 2 hours</font><br>
+                <font color="#388e3c" size="1">&#10003; 100% Organic Certified</font><br><br>
+                <input type="button" value="Add to Cart &#128722;">&nbsp;<a href="#">&#10084;</a>
+              </td></tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 11 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#e8eaf6">
+                <td align="center"><font size="1" color="#283593">&#128218; BOOKS</font></td>
+              </tr>
+              <tr><td align="center">
+                <a href="#"><img src="https://placehold.co/180x180/e8eaf6/283593?text=Rich+Dad" width="180" height="180" alt="Book"></a>
+              </td></tr>
+              <tr><td>
+                <font size="1" color="#888">Penguin Books</font><br>
+                <a href="#"><b>Rich Dad Poor Dad - Robert Kiyosaki</b></a><br>
+                <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#11088;</font> <font size="1">(4.8) 45,000 reviews</font><br><br>
+                <font size="3"><b>&#8377;299</b></font>
+                &nbsp;<font size="1" color="#888"><s>&#8377;499</s></font>
+                &nbsp;<font color="#cc0000" size="1"><b>40% off</b></font><br>
+                <font color="#388e3c" size="1">&#10003; Free Delivery</font><br>
+                <font color="#388e3c" size="1">&#10003; Kindle Edition Available</font><br><br>
+                <input type="button" value="Add to Cart &#128722;">&nbsp;<a href="#">&#10084;</a>
+              </td></tr>
+            </table>
+          </td>
+
+          <!-- PRODUCT 12 -->
+          <td width="25%" align="center">
+            <table width="100%" border="1" bordercolor="#dddddd" cellpadding="10" cellspacing="0">
+              <tr bgcolor="#fce4ec">
+                <td align="center"><font size="1" color="#ad1457">&#128149; BEAUTY</font></td>
+              </tr>
+              <tr><td align="center">
+                <a href="#"><img src="https://placehold.co/180x180/fce4ec/880e4f?text=L'Oreal" width="180" height="180" alt="Beauty"></a>
+              </td></tr>
+              <tr><td>
+                <font size="1" color="#888">L'Oreal Paris</font><br>
+                <a href="#"><b>L'Oreal Paris Revitalift Anti-Aging Serum</b></a><br>
+                <font color="#ff6600">&#11088;&#11088;&#11088;&#11088;&#9733;</font> <font size="1">(4.5) 7,650 reviews</font><br><br>
+                <font size="3"><b>&#8377;849</b></font>
+                &nbsp;<font size="1" color="#888"><s>&#8377;1,299</s></font>
+                &nbsp;<font color="#cc0000" size="1"><b>35% off</b></font><br>
+                <font color="#388e3c" size="1">&#10003; Free with &#8377;999+ order</font><br>
+                <font color="#388e3c" size="1">&#10003; Dermatologist Tested</font><br><br>
+                <input type="button" value="Add to Cart &#128722;">&nbsp;<a href="#">&#10084;</a>
+              </td></tr>
+            </table>
+          </td>
+
+        </tr>
+      </table>
+
+      <!-- PAGINATION -->
+      <br>
+      <center>
+        <b>Page: </b>
+        <a href="#">1</a> &nbsp;
+        <a href="#">2</a> &nbsp;
+        <a href="#">3</a> &nbsp;
+        <a href="#">4</a> &nbsp;
+        <a href="#">5</a> &nbsp;
+        ... &nbsp;
+        <a href="#">21</a> &nbsp;
+        <a href="#">Next &gt;&gt;</a>
+      </center>
+      <br>
+
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ============================
+     WHY CHOOSE US
+============================= -->
+<table width="100%" border="1" bordercolor="#dddddd" cellpadding="20" cellspacing="0" bgcolor="#f9f9f9">
+  <tr align="center">
+    <td width="25%">
+      <font size="4">&#128666;</font><br>
+      <b>Free Delivery</b><br>
+      <font size="2" color="#666">On orders above &#8377;499. Delivered in 1-3 business days.</font>
+    </td>
+    <td width="25%">
+      <font size="4">&#128260;</font><br>
+      <b>Easy Returns</b><br>
+      <font size="2" color="#666">30-day hassle-free returns. No questions asked.</font>
+    </td>
+    <td width="25%">
+      <font size="4">&#128274;</font><br>
+      <b>Secure Payment</b><br>
+      <font size="2" color="#666">100% secure payments via SSL encryption.</font>
+    </td>
+    <td width="25%">
+      <font size="4">&#128222;</font><br>
+      <b>24/7 Support</b><br>
+      <font size="2" color="#666">Customer care available round the clock for you.</font>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ============================
+     NEWSLETTER
+============================= -->
+<table width="100%" border="0" cellpadding="25" cellspacing="0" bgcolor="#1a1a2e">
+  <tr>
+    <td align="center">
+      <font color="#ffcc00" size="5"><b>&#128140; Subscribe &amp; Save!</b></font><br>
+      <font color="#cccccc" size="3">Get exclusive deals, new arrivals &amp; coupon codes in your inbox.</font><br><br>
+      <form action="#" method="post">
+        <input type="text" name="name" size="20" placeholder="Your Name">
+        &nbsp;
+        <input type="email" name="email" size="30" placeholder="Enter your email address">
+        &nbsp;
+        <input type="submit" value=" Subscribe Now &#9993;">
+      </form>
+      <br>
+      <font color="#888888" size="1">&#128274; We respect your privacy. No spam, ever. Unsubscribe anytime.</font>
+    </td>
+  </tr>
+</table>
+
+<hr>
+
+<!-- ============================
+     FOOTER
+============================= -->
+<table width="100%" border="0" cellpadding="20" cellspacing="0" bgcolor="#111111">
+  <tr valign="top">
+
+    <td width="25%">
+      <font color="#ff6b35" size="4"><b>&#128722; ShopNow</b></font><br><br>
+      <font color="#aaaaaa" size="2">
+        India's fastest growing online shopping platform.<br>
+        Quality products. Great prices. Fast delivery.<br><br>
+        &#128222; 1800-123-4567 (Toll Free)<br>
+        &#9993; support@shopnow.in<br>
+        &#128339; Mon-Sat, 9AM - 9PM
+      </font>
+    </td>
+
+    <td width="18%">
+      <font color="white"><b>COMPANY</b></font><br><hr>
+      <font color="#aaaaaa" size="2">
+        <a href="#"><font color="#aaaaaa">About Us</font></a><br>
+        <a href="#"><font color="#aaaaaa">Careers</font></a><br>
+        <a href="#"><font color="#aaaaaa">Press</font></a><br>
+        <a href="#"><font color="#aaaaaa">Blog</font></a><br>
+        <a href="#"><font color="#aaaaaa">Investor Relations</font></a><br>
+        <a href="#"><font color="#aaaaaa">Affiliates</font></a>
+      </font>
+    </td>
+
+    <td width="18%">
+      <font color="white"><b>HELP</b></font><br><hr>
+      <font color="#aaaaaa" size="2">
+        <a href="#"><font color="#aaaaaa">My Account</font></a><br>
+        <a href="#"><font color="#aaaaaa">Track Order</font></a><br>
+        <a href="#"><font color="#aaaaaa">Return Order</font></a><br>
+        <a href="#"><font color="#aaaaaa">Cancel Order</font></a><br>
+        <a href="#"><font color="#aaaaaa">FAQs</font></a><br>
+        <a href="#"><font color="#aaaaaa">Contact Us</font></a>
+      </font>
+    </td>
+
+    <td width="18%">
+      <font color="white"><b>POLICIES</b></font><br><hr>
+      <font color="#aaaaaa" size="2">
+        <a href="#"><font color="#aaaaaa">Privacy Policy</font></a><br>
+        <a href="#"><font color="#aaaaaa">Terms of Use</font></a><br>
+        <a href="#"><font color="#aaaaaa">Shipping Policy</font></a><br>
+        <a href="#"><font color="#aaaaaa">Return Policy</font></a><br>
+        <a href="#"><font color="#aaaaaa">Cookie Policy</font></a><br>
+        <a href="#"><font color="#aaaaaa">Sitemap</font></a>
+      </font>
+    </td>
+
+    <td width="21%">
+      <font color="white"><b>CONNECT WITH US</b></font><br><hr>
+      <font color="#aaaaaa" size="2">
+        &#128248; <a href="#"><font color="#3b9ddd">Facebook</font></a><br>
+        &#128247; <a href="#"><font color="#e1306c">Instagram</font></a><br>
+        &#128038; <a href="#"><font color="#1da1f2">Twitter / X</font></a><br>
+        &#127909; <a href="#"><font color="#ff0000">YouTube</font></a><br>
+        &#128101; <a href="#"><font color="#0077b5">LinkedIn</font></a><br>
+      </font>
+      <br>
+      <font color="white" size="1"><b>DOWNLOAD APP</b></font><br>
+      <font size="1" color="#aaaaaa">
+        <a href="#"><font color="#aaaaaa">&#128241; Google Play Store</font></a><br>
+        <a href="#"><font color="#aaaaaa">&#127822; Apple App Store</font></a>
+      </font>
+    </td>
+
+  </tr>
+</table>
+
+<!-- PAYMENT ICONS -->
+<table width="100%" border="0" cellpadding="10" bgcolor="#0a0a0a">
+  <tr align="center">
+    <td>
+      <font color="#888888" size="2">
+        <b>SECURE PAYMENTS:</b> &nbsp;
+        &#128179; Visa &nbsp;|&nbsp; MasterCard &nbsp;|&nbsp; RuPay &nbsp;|&nbsp;
+        UPI &nbsp;|&nbsp; Net Banking &nbsp;|&nbsp; PayTm &nbsp;|&nbsp;
+        PhonePe &nbsp;|&nbsp; Google Pay &nbsp;|&nbsp; Amazon Pay &nbsp;|&nbsp;
+        Cash on Delivery
+      </font>
+    </td>
+  </tr>
+</table>
+
+<!-- BOTTOM COPYRIGHT -->
+<table width="100%" border="0" cellpadding="12" bgcolor="#050505">
+  <tr align="center">
+    <td>
+      <font color="#555555" size="1">
+        &copy; 2025 ShopNow Pvt. Ltd. All Rights Reserved. &nbsp;|&nbsp;
+        CIN: U74999DL2025PTC000001 &nbsp;|&nbsp;
+        Registered Office: 123, Connaught Place, New Delhi - 110001, India
+      </font>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
+
+    
+
